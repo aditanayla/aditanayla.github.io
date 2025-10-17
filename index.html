@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Teknologi Masa Depan - Jurusan TKJ</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom CSS untuk tema TKJ */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* slate-900 */
+        }
+
+        /* Latar belakang hero dengan pola sirkuit yang subtle */
+        .hero-bg {
+            background-color: #0f172a;
+            background-image: 
+                radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0),
+                radial-gradient(circle at 10px 10px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 20px 20px;
+            position: relative;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, rgba(15, 23, 42, 0.6) 0%, #0f172a 70%);
+        }
+
+        /* Efek glowing pada teks dan tombol */
+        .glowing-text {
+            text-shadow: 0 0 8px rgba(59, 130, 246, 0.6), 0 0 20px rgba(59, 130, 246, 0.4);
+        }
+        .glowing-btn {
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.5), 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+        .card-hover {
+            transition: all 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            background-color: #1e293b; /* slate-800 */
+        }
+    </style>
+</head>
+<body class="text-slate-300">
+
+    <!-- Header / Navbar -->
+    <header id="header" class="bg-slate-900/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white flex items-center gap-2">
+                <i data-lucide="cpu" class="text-blue-500"></i>
+                <span class="glowing-text">SMK-TMD</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="hover:text-blue-400 transition-colors">Beranda</a>
+                <a href="#tentang" class="hover:text-blue-400 transition-colors">Tentang Kami</a>
+                <a href="#jurusan" class="hover:text-blue-400 transition-colors">Jurusan</a>
+                <a href="#galeri" class="hover:text-blue-400 transition-colors">Galeri</a>
+                <a href="#kontak" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors">Kontak</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900">
+            <a href="#home" class="block py-2 px-6 hover:bg-slate-800">Beranda</a>
+            <a href="#tentang" class="block py-2 px-6 hover:bg-slate-800">Tentang Kami</a>
+            <a href="#jurusan" class="block py-2 px-6 hover:bg-slate-800">Jurusan</a>
+            <a href="#galeri" class="block py-2 px-6 hover:bg-slate-800">Galeri</a>
+            <a href="#kontak" class="block py-2 px-6 hover:bg-slate-800">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen hero-bg flex items-center justify-center text-center">
+            <div class="container mx-auto px-6 z-10">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-4 animate-fade-in-down glowing-text">
+                    Membentuk Ahli Jaringan <br> Generasi Berikutnya
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8 animate-fade-in-up">
+                    Di SMK Teknologi Masa Depan, kami mendedikasikan diri untuk mencetak lulusan Teknik Komputer dan Jaringan yang siap menghadapi tantangan industri digital.
+                </p>
+                <a href="#jurusan" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform hover:scale-105 glowing-btn">
+                    Jelajahi Jurusan
+                </a>
+            </div>
+        </section>
+
+        <!-- Tentang Kami Section -->
+        <section id="tentang" class="py-20 bg-slate-950">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://placehold.co/600x400/1e293b/94a3b8?text=Gedung+Sekolah" alt="Gedung Sekolah" class="rounded-xl shadow-2xl w-full">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-4">Selamat Datang di <span class="text-blue-400">SMK Teknologi Masa Depan</span></h2>
+                        <p class="mb-4">
+                            Kami adalah lembaga pendidikan kejuruan yang berfokus pada pengembangan talenta di bidang teknologi informasi. Dengan kurikulum yang relevan dengan industri dan fasilitas modern, kami berkomitmen untuk memberikan pendidikan terbaik bagi siswa-siswi kami.
+                        </p>
+                        <p>
+                            Visi kami adalah menjadi pusat unggulan pendidikan teknologi yang menghasilkan lulusan kompeten, inovatif, dan berkarakter. Misi kami adalah menyelenggarakan pembelajaran berbasis proyek, menjalin kemitraan dengan industri, dan menumbuhkan budaya belajar sepanjang hayat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jurusan Section -->
+        <section id="jurusan" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-white mb-2">Program Keahlian Unggulan</h2>
+                <p class="text-slate-400 mb-12 max-w-2xl mx-auto">Kami menawarkan beberapa program keahlian yang paling dicari di dunia industri saat ini.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card TKJ -->
+                    <div class="bg-slate-900 p-8 rounded-xl card-hover border border-slate-700">
+                        <div class="bg-blue-500/10 text-blue-400 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
+                            <i data-lucide="network" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Teknik Komputer & Jaringan (TKJ)</h3>
+                        <p class="text-slate-400">Mempelajari perakitan komputer, instalasi sistem operasi, administrasi server, dan konfigurasi jaringan skala kecil hingga menengah.</p>
+                    </div>
+                    <!-- Card RPL -->
+                    <div class="bg-slate-900 p-8 rounded-xl card-hover border border-slate-700">
+                        <div class="bg-green-500/10 text-green-400 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
+                            <i data-lucide="code-2" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Rekayasa Perangkat Lunak (RPL)</h3>
+                        <p class="text-slate-400">Fokus pada desain, pengembangan, dan pengujian perangkat lunak, mulai dari aplikasi desktop, web, hingga mobile.</p>
+                    </div>
+                    <!-- Card Multimedia -->
+                    <div class="bg-slate-900 p-8 rounded-xl card-hover border border-slate-700">
+                        <div class="bg-purple-500/10 text-purple-400 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
+                            <i data-lucide="film" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Multimedia (MM)</h3>
+                        <p class="text-slate-400">Mengembangkan kreativitas dalam bidang desain grafis, animasi 2D & 3D, videografi, dan pengembangan konten digital interaktif.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keunggulan Section -->
+        <section class="py-20 bg-slate-950">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-white mb-12 text-center">Mengapa Memilih Kami?</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <i data-lucide="award" class="w-12 h-12 text-blue-400 mx-auto mb-4"></i>
+                        <h4 class="text-xl font-semibold text-white mb-2">Kurikulum Standar Industri</h4>
+                        <p class="text-slate-400">Kurikulum kami selalu diperbarui sesuai kebutuhan industri terkini.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <i data-lucide="hard-drive" class="w-12 h-12 text-blue-400 mx-auto mb-4"></i>
+                        <h4 class="text-xl font-semibold text-white mb-2">Fasilitas Laboratorium Modern</h4>
+                        <p class="text-slate-400">Lab Jaringan & Komputer dengan perangkat terbaru untuk praktek.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-lg">
+                        <i data-lucide="users" class="w-12 h-12 text-blue-400 mx-auto mb-4"></i>
+                        <h4 class="text-xl font-semibold text-white mb-2">Guru & Instruktur Ahli</h4>
+                        <p class="text-slate-400">Dibimbing oleh para pengajar profesional dan bersertifikat.</p>
+                    </div>
+                     <div class="bg-slate-900 p-6 rounded-lg">
+                        <i data-lucide="briefcase" class="w-12 h-12 text-blue-400 mx-auto mb-4"></i>
+                        <h4 class="text-xl font-semibold text-white mb-2">Koneksi Dunia Kerja</h4>
+                        <p class="text-slate-400">Program magang dan penyaluran kerja ke perusahaan mitra.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri Section -->
+        <section id="galeri" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-white mb-12 text-center">Galeri Kegiatan Siswa</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="group overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Praktik+Lab" alt="Kegiatan 1" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                    <div class="group overflow-hidden rounded-lg">
+                         <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Workshop" alt="Kegiatan 2" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                    <div class="group overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Lomba+Koding" alt="Kegiatan 3" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                    <div class="group overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Kunjungan+Industri" alt="Kegiatan 4" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                    <div class="group overflow-hidden rounded-lg col-span-2 row-span-2">
+                        <img src="https://placehold.co/800x800/1e293b/94a3b8?text=Juara+Nasional" alt="Kegiatan 5" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                     <div class="group overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Seminar+IT" alt="Kegiatan 6" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                    <div class="group overflow-hidden rounded-lg">
+                        <img src="https://placehold.co/400x400/1e293b/94a3b8?text=Proyek+Siswa" alt="Kegiatan 7" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="kontak" class="bg-slate-950 border-t border-slate-800">
+            <div class="container mx-auto px-6 py-12">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-4">SMK Teknologi Masa Depan</h4>
+                        <p class="text-slate-400">Jl. Kabel Jaringan No. 1337, <br>Kota Server, Kode Pos 5000</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-4">Hubungi Kami</h4>
+                        <p class="text-slate-400">Email: <a href="mailto:info@smktmd.sch.id" class="hover:text-blue-400">info@smktmd.sch.id</a></p>
+                        <p class="text-slate-400">Telepon: (021) 123-4567</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-4">Media Sosial</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-slate-400 hover:text-blue-400"><i data-lucide="instagram"></i></a>
+                            <a href="#" class="text-slate-400 hover:text-blue-400"><i data-lucide="youtube"></i></a>
+                            <a href="#" class="text-slate-400 hover:text-blue-400"><i data-lucide="facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 pt-8 border-t border-slate-800 text-center text-slate-500">
+                    <p>&copy; 2025 SMK Teknologi Masa Depan. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+    
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // Script untuk Mobile Menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Script untuk menutup mobile menu saat link di-klik
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Script untuk mengubah background header saat scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-2');
+                header.classList.add('py-4');
+            }
+        });
+
+    </script>
+</body>
+                                                    </html>
+  
